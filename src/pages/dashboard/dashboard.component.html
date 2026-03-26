@@ -1,0 +1,30 @@
+<div class="container">
+  <h2>User Dashboard</h2>
+
+  <input
+    type="text"
+    placeholder="Search by name or email"
+    [(ngModel)]="searchText"
+    (input)="search()"
+  />
+
+  <table>
+    <thead>
+      <tr>
+        <th (click)="sortBy('name')">Name</th>
+        <th>Email</th>
+        <th>Phone</th>
+        <th (click)="sortBy('company')">Company</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let user of filteredUsers" (click)="goToDetail(user.id)">
+        <td>{{ user.name }}</td>
+        <td>{{ user.email }}</td>
+        <td>{{ user.phone }}</td>
+        <td>{{ user.company?.name }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>

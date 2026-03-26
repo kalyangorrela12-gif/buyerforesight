@@ -1,0 +1,28 @@
+.container {
+  padding: 20px;
+}
+
+input {
+  margin-bottom: 15px;
+  padding: 8px;
+  width: 300px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  cursor: pointer;
+  background-color: #f0f0f0;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 10px;
+}
+
+tr:hover {
+  background-color: #f9f9f9;
+}
